@@ -1,0 +1,14 @@
+# Discord Bot Dependencies
+discord.py==2.3.2
+
+# HTTP Requests
+aiohttp==3.9.1
+
+# Web Scraping
+beautifulsoup4==4.12.2
+
+# HTML Parser
+lxml==4.9.3
+
+# Environment Variables
+python-dotenv==1.0.0
